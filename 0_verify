@@ -1,0 +1,9 @@
+#!/bin/bash
+
+Directory_name="assignment_dir"
+path="home/Shell_script"
+if [-d "$path"]; then
+ echo "Student created $Directory_name"
+     else
+     echo "Student did not create $Directory_name"
+fi
